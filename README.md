@@ -158,6 +158,7 @@
 | [2029-stone-game-ix](https://github.com/7632Amritanshu/Leetcode-Challenge/tree/master/2029-stone-game-ix) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/7632Amritanshu/Leetcode-Challenge/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/7632Amritanshu/Leetcode-Challenge/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
+| [3360-stone-removal-game](https://github.com/7632Amritanshu/Leetcode-Challenge/tree/master/3360-stone-removal-game) |
 | [3524-find-x-value-of-array-i](https://github.com/7632Amritanshu/Leetcode-Challenge/tree/master/3524-find-x-value-of-array-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/7632Amritanshu/Leetcode-Challenge/tree/master/3536-maximum-product-of-two-digits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/7632Amritanshu/Leetcode-Challenge/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -260,6 +261,7 @@
 | [0067-add-binary](https://github.com/7632Amritanshu/Leetcode-Challenge/tree/master/0067-add-binary) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/7632Amritanshu/Leetcode-Challenge/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/7632Amritanshu/Leetcode-Challenge/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3360-stone-removal-game](https://github.com/7632Amritanshu/Leetcode-Challenge/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/7632Amritanshu/Leetcode-Challenge/tree/master/3498-reverse-degree-of-a-string) |
 ## String Matching
 |  |
